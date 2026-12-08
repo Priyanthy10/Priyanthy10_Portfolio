@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#FAF4EE"/>
+  <rect x="0" y="0" width="800" height="44" fill="#F5EBE2"/>
+  <circle cx="28" cy="22" r="6" fill="#745751"/>
+  <circle cx="50" cy="22" r="6" fill="#745751" opacity="0.5"/>
+  <circle cx="72" cy="22" r="6" fill="#745751" opacity="0.25"/>
+  <text x="400" y="26" fill="#745751" font-family="monospace" font-size="11" text-anchor="middle">garageflow.local</text>
+  <rect x="36" y="72" width="180" height="392" rx="8" fill="#F5EBE2"/>
+  <text x="60" y="114" fill="#745751" font-family="sans-serif" font-size="18" font-weight="800">GarageFlow</text>
+  <rect x="56" y="142" width="140" height="32" rx="4" fill="#745751"/>
+  <text x="72" y="163" fill="#F5EBE2" font-family="monospace" font-size="11" font-weight="700">JOB CARDS</text>
+  <rect x="56" y="186" width="140" height="32" rx="4" fill="#4E3732"/>
+  <text x="72" y="207" fill="#745751" font-family="monospace" font-size="11">INVENTORY</text>
+  <rect x="56" y="230" width="140" height="32" rx="4" fill="#4E3732"/>
+  <text x="72" y="251" fill="#745751" font-family="monospace" font-size="11">INVOICING</text>
+  <rect x="240" y="72" width="524" height="120" rx="8" fill="#745751"/>
+  <text x="268" y="118" fill="#F5EBE2" font-family="sans-serif" font-size="26" font-weight="800">Service Bay Control</text>
+  <text x="268" y="150" fill="#F5EBE2" font-family="monospace" font-size="13">14 VEHICLES IN SERVICE · 98% PARTS IN STOCK</text>
+  <rect x="240" y="216" width="250" height="248" rx="8" stroke="#F5EBE2" stroke-width="2" fill="#FAF4EE"/>
+  <text x="264" y="252" fill="#F5EBE2" font-family="monospace" font-size="12" font-weight="700">JOB #GF-104 · IN BAY</text>
+  <rect x="264" y="274" width="202" height="12" rx="3" fill="#745751"/>
+  <rect x="264" y="302" width="160" height="10" rx="3" fill="#F5EBE2" opacity="0.25"/>
+  <rect x="264" y="396" width="120" height="36" rx="4" fill="#F5EBE2"/>
+  <text x="324" y="419" fill="#745751" font-family="monospace" font-size="11" text-anchor="middle">MARK READY</text>
+  <rect x="514" y="216" width="250" height="248" rx="8" stroke="#F5EBE2" stroke-width="2" fill="#745751"/>
+  <text x="538" y="252" fill="#F5EBE2" font-family="monospace" font-size="12" font-weight="700">SPARE PARTS ALERTS</text>
+  <rect x="538" y="278" width="202" height="44" rx="4" fill="#FAF4EE"/>
+  <rect x="538" y="336" width="202" height="44" rx="4" fill="#FAF4EE"/>
+  <rect x="538" y="394" width="202" height="44" rx="4" fill="#F5EBE2"/>
+</svg>
