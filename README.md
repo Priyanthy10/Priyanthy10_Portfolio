@@ -1,29 +1,60 @@
-# Welcome to your Lovable project
+# Priyanthy Sithamparanathan — Portfolio
 
-This project was built with [Lovable](https://lovable.dev).
+Personal full-stack developer portfolio featuring responsive desktop and mobile layouts, project showcase cards linked to source repositories, technical skills, and an integrated contact form.
 
-## Build with Lovable
+## Tech Stack
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- **Framework**: [React](https://react.dev) + [TanStack Start](https://tanstack.com/start) & [TanStack Router](https://tanstack.com/router)
+- **Language**: [TypeScript](https://www.typescriptlang.org)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com)
+- **Icons**: [Lucide React](https://lucide.dev)
+- **Email**: [Nodemailer](https://nodemailer.com) (Gmail SMTP)
+- **Testing & Tooling**: [Vite](https://vite.dev), [Vitest](https://vitest.dev), [ESLint](https://eslint.org), [Prettier](https://prettier.io)
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Getting Started
 
-## Development
+### Prerequisites
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+- Node.js and npm installed locally
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+### Local Setup
 
-## Built with
+1. Clone the repository and install dependencies:
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+   ```sh
+   git clone <this-repository-url>
+   cd <repository-name>
+   npm install
+   ```
+
+2. Configure environment variables for the contact form by copying `.env.example` to `.env.local` and adding your Gmail App Password:
+
+   ```env
+   GMAIL_USER=your-email@gmail.com
+   GMAIL_APP_PASSWORD=your-16-char-app-password
+   CONTACT_TO_EMAIL=your-email@gmail.com
+   ```
+
+3. Start the development server:
+   ```sh
+   npm run dev
+   ```
+
+## Scripts
+
+- `npm run dev` — Start the Vite development server
+- `npm run build` — Build client and server bundles for production
+- `npm run preview` — Preview the production build locally
+- `npm run lint` — Run ESLint checks
+- `npm run format` — Format source files with Prettier
+- `npm test` — Run the Vitest test suite
+
+## Deployment (Vercel)
+
+1. Import this repository in Vercel with `npm run build` as the build command and `npm install` as the install command.
+2. Add the following environment variables in Vercel Project Settings:
+   - `NITRO_PRESET=vercel`
+   - `GMAIL_USER`
+   - `GMAIL_APP_PASSWORD`
+   - `CONTACT_TO_EMAIL`
+3. Deploy to publish and auto-deploy on subsequent pushes to `main`.
